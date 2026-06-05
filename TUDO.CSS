@@ -1,0 +1,13 @@
+body{
+
+background-color: black;
+
+button {
+    font-size: 17px;
+    padding: 2px 4px; /* reduz a área interna */
+    margin: 0;        /* remove espaço externo */
+    width: auto;      /* evita largura fixa */
+    height: auto;     /* evita altura fixa */
+}
+
+}
